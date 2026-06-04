@@ -8,6 +8,11 @@ Colecao de mini projetos em Go organizados em pastas separadas.
 - `projects/tarefas-cli`
 - `projects/notes-api`
 - `projects/log-analyzer`
+- `projects/workflow-runner`
+- `projects/inventory-api`
+- `projects/snapshot-diff`
+- `projects/event-aggregator`
+- `projects/url-shortener`
 
 ## Objetivo
 
@@ -21,4 +26,3 @@ Entre em cada pasta e execute o projeto individualmente.
 cd projects/calculadora-cli
 go run . -a 10 -b 5 -op add
 ```
-
