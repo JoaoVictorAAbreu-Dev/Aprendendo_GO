@@ -1,6 +1,6 @@
 # Calculadora CLI
 
-Mini projeto em Go para executar operacoes basicas pela linha de comando.
+Utilitario de linha de comando para operacoes matematicas basicas e funcoes extras.
 
 ## Funcionalidades
 
@@ -13,16 +13,17 @@ Mini projeto em Go para executar operacoes basicas pela linha de comando.
 
 ## Requisitos
 
-- Go 1.22+
+- Go 1.22 ou superior
 
-## Executar
+## Uso
 
 ```bash
 go run . -a 10 -b 5 -op add
 go run . -a 10 -b 5 -op div
+go run . -a 2 -b 8 -op pow
 ```
 
-## Operacoes aceitas
+## Operacoes disponiveis
 
 - `add`
 - `sub`
@@ -30,4 +31,3 @@ go run . -a 10 -b 5 -op div
 - `div`
 - `pow`
 - `mod`
-

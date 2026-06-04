@@ -1,6 +1,13 @@
 # Inventory API
 
-API em Go puro para controle de inventario com filtros, paginação simples e resumo agregado.
+API em Go puro para controle de inventario com filtros, paginação e agregacoes.
+
+## Recursos
+
+- CRUD de itens
+- Filtro por categoria e estoque minimo
+- Paginação simples
+- Resumo agregado do inventario
 
 ## Rotas
 
@@ -24,4 +31,3 @@ API em Go puro para controle de inventario com filtros, paginação simples e re
 ```bash
 go run .
 ```
-

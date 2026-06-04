@@ -1,12 +1,12 @@
 # Workflow Runner
 
-Executor em Go para workflows definidos em JSON com dependencias entre tarefas e execucao concorrente.
+Executor concorrente de workflows declarativos em JSON com dependencias entre tarefas.
 
-## Funcionalidades
+## Recursos
 
-- Valida tarefas e dependencias
-- Agenda tarefas prontas em paralelo
-- Gera relatorio final em JSON
+- Validacao de estrutura e dependencias
+- Execucao paralela de tarefas liberadas
+- Relatorio final em JSON
 
 ## Exemplo de entrada
 
@@ -25,4 +25,3 @@ Executor em Go para workflows definidos em JSON com dependencias entre tarefas e
 ```bash
 go run . -file workflow.json -workers 3
 ```
-

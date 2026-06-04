@@ -1,8 +1,8 @@
 # Snapshot Diff
 
-Ferramenta em Go para comparar dois diretórios por hash de arquivo.
+Ferramenta em Go para comparar dois diretórios com base no hash dos arquivos.
 
-## O que entrega
+## Saida
 
 - Arquivos adicionados
 - Arquivos removidos
@@ -15,4 +15,3 @@ Ferramenta em Go para comparar dois diretórios por hash de arquivo.
 go run . -left ./old -right ./new
 go run . -left ./old -right ./new -json
 ```
-

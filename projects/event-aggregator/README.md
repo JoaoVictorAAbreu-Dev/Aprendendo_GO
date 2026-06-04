@@ -1,6 +1,6 @@
 # Event Aggregator
 
-Agregador em Go para streams JSONL com metricas por tipo, origem e usuario.
+Agregador em Go para streams JSONL com metricas por tipo, origem, usuario e valor.
 
 ## Formato de entrada
 
@@ -19,8 +19,7 @@ cat events.jsonl | go run .
 
 ## Saida
 
-- total de eventos
-- soma e media de `value`
-- tipo mais frequente
-- contagem por `type`, `source` e `user`
-
+- Total de eventos
+- Soma e media de `value`
+- Tipo mais frequente
+- Contagem por `type`, `source` e `user`

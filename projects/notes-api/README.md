@@ -1,6 +1,14 @@
 # Notes API
 
-API REST em Go puro para criar, listar, atualizar e remover notas.
+API REST em Go puro para gerenciamento de notas com operacoes de CRUD.
+
+## Recursos
+
+- Criar notas
+- Listar notas
+- Consultar nota por id
+- Atualizar nota
+- Remover nota
 
 ## Rotas
 
@@ -25,4 +33,3 @@ go run .
   "content": "Revisar net/http e JSON"
 }
 ```
-

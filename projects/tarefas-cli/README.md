@@ -1,6 +1,13 @@
 # Tarefas CLI
 
-Mini app em Go para adicionar, listar, concluir e remover tarefas com persistencia em JSON.
+Aplicacao local para controle simples de tarefas com persistencia em JSON.
+
+## Recursos
+
+- Criar tarefas
+- Listar tarefas
+- Marcar como concluida
+- Remover tarefas
 
 ## Comandos
 
@@ -9,15 +16,15 @@ Mini app em Go para adicionar, listar, concluir e remover tarefas com persistenc
 - `done <id>`
 - `delete <id>`
 
-## Exemplo
+## Exemplos
 
 ```bash
 go run . add estudar Go
 go run . list
 go run . done 1
+go run . delete 1
 ```
 
-## Armazenamento
+## Persistencia
 
-Os dados ficam em `.data/tarefas.json`.
-
+Os dados sao salvos em `.data/tarefas.json`.

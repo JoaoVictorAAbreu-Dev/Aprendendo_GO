@@ -1,17 +1,16 @@
 # Log Analyzer
 
-Ferramenta em Go para analisar arquivos de log e extrair estatisticas basicas.
+Ferramenta de linha de comando para extrair estatisticas de arquivos de log.
 
-## O que faz
+## Recursos
 
-- Conta linhas
-- Conta palavras
-- Conta ocorrencias de `info`, `warn` e `error`
-- Mostra as palavras mais frequentes
+- Contagem de linhas
+- Contagem de palavras
+- Ocorrencias de `info`, `warn` e `error`
+- Ranking de palavras mais frequentes
 
 ## Executar
 
 ```bash
 go run . -file exemplo.log -top 10
 ```
-
